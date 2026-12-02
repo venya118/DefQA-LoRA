@@ -36,3 +36,6 @@ RAG with FAISS, quantization benchmarks (FP16 vs 4-bit), LLM-as-judge evaluation
 
 ## Files
 notebook.ipynb, defqa_dataset.json, defqa-lora.zip (adapter), loss screenshots
+
+## Author
+Venya Rajput
